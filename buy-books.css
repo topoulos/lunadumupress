@@ -234,6 +234,11 @@ a {
   font-size: 1.2rem;
 }
 
+.format-price s {
+  margin-right: 0.35rem;
+  color: var(--muted);
+}
+
 .format-benefit {
   margin: 0.8rem 0 1.1rem;
   color: var(--muted);
