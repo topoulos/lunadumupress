@@ -50,14 +50,19 @@
     } catch (error) {}
   }
 
-  /** Ads lander standards → ML Ad Platform allowed values. Empty = no copy by 1b. */
+  /** Ads lander standards → ML Ad Platform values. Empty = no copy by 1b.
+   *  "curios" is allowlisted so /join?utm_source=curios fills fields[ad_platform]
+   *  the same way facebook/instagram/youtube/google already do. Other sources
+   *  are unchanged. join-curios.html also forces this value via data-ad-platform
+   *  (see forcedAdPlatform) even when utm_source is missing. */
   function adPlatformFromAttribution(attr) {
     var source = String((attr && attr.utm_source) || '').toLowerCase().trim();
     if (
       source === 'facebook' ||
       source === 'instagram' ||
       source === 'youtube' ||
-      source === 'google'
+      source === 'google' ||
+      source === 'curios'
     ) {
       return source;
     }
@@ -139,6 +144,23 @@
     }
   }
 
+
+  /** Optional page or embed override. join-curios.html sets
+   *  data-ad-platform="curios" so Curios signups are tagged even with no
+   *  utm_source. Other pages omit the attribute and keep existing behavior.
+   *  Newsletter can swap the value, or later a field name, without a new form. */
+  function forcedAdPlatform(form) {
+    var value = '';
+    if (form && form.closest) {
+      var holder = form.closest('[data-ad-platform]');
+      if (holder) value = holder.getAttribute('data-ad-platform') || '';
+    }
+    if (!value && document.body) {
+      value = document.body.getAttribute('data-ad-platform') || '';
+    }
+    return String(value).toLowerCase().trim();
+  }
+
   function applyAttributionToForm(form) {
     if (!form || !form.querySelector) return;
     // MailerLite embedded forms (and any form that already has these fields).
@@ -150,7 +172,8 @@
     if (!looksLikeMl) return;
 
     var attr = readAttribution();
-    var platform = adPlatformFromAttribution(attr);
+    // Page/embed override wins when present (join-curios.html sets data-ad-platform="curios").
+    var platform = forcedAdPlatform(form) || adPlatformFromAttribution(attr);
     var campaign = attr.utm_campaign ? String(attr.utm_campaign) : '';
     // Always hide native Ad Platform / utm_campaign controls on landers,
     // even when values are empty (organic).
