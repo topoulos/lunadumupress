@@ -1,6 +1,15 @@
 {
   "items": [
     {
+      "id": "this-week-2026-12-07",
+      "type": "news",
+      "date": "2026-12-07",
+      "title": "This week at Luna Dumu: the Vow audiobook is underway",
+      "summary": "Big news: the audiobook of Moon Gun Sam Book One, The Dolphin — Vow, is officially getting started! The manuscript is being prepped for narration and will be delivered this week, and we're aiming to start recording in January or February. Also in the works: a preorder trailer for Psalms of Chaos, and the Psalms paperback is being readied for preorder at bookstore websites. And this Wednesday, Dec 9, Book Barbarian is featuring the Vow ebook at $0.99 (the sale price runs through Dec 31).",
+      "link": "https://lunadumupress.com/buy-vow.html",
+      "joinLink": "https://lunadumupress.com/join"
+    },
+    {
       "id": "holiday-reading-psalms-2026-11-23",
       "type": "news",
       "date": "2026-11-23",
