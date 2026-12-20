@@ -1,0 +1,186 @@
+{
+  "slug": "pod-017",
+  "number": "017",
+  "subject": "Pod #017 — Safe here",
+  "previewText": "Kuranis explains the test. Jamestown commits a small horticultural crime on his way to Med Bay.",
+  "heading": "Safe Here",
+  "deck": "Four cards from The Dolphin — Vow, from a cell at Shackleton Station to the couch at Randolph House.",
+  "accent": "#eb6849",
+  "hero": {
+    "image": "../../images/newsletters/pod-017/hero-showers.jpg",
+    "wordmark": "../../images/mgs-title.png",
+    "alt": "Steam hangs under a single light in the empty showers at Shackleton Station."
+  },
+  "opening": {
+    "title": "Hey Pod. Alex has an answer for us.",
+    "copy": [
+      "Last time I asked you if Sam kept his promise to Alex. I figured it was only fair to let her weigh in.",
+      "“I’d have done the same.”",
+      "There you go. We could’ve saved ourselves two weeks of worrying about what Alex thought of Sam. Now we get to worry about what Kuranis thinks of the two of them."
+    ]
+  },
+  "cards": [
+    {
+      "code": "DV-070",
+      "title": "Who Owns Who",
+      "image": "../../images/newsletters/pod-017/dv070.jpg",
+      "alt": "Kuranis stands beside Sam’s cot in the cell.",
+      "copy": [
+        "Sam wakes up in a cell with blood on his knuckles. He wants to know what his sentence is. There isn’t one. Turns out the two men who hurt Alex were taking a test of their own. According to Kuranis, they passed.",
+        "“They’re dead.”",
+        "I’d love to know how long Sam sat there waiting for an answer to that one."
+      ]
+    },
+    {
+      "code": "DV-071",
+      "title": "Don’t Make It Weird",
+      "image": "../../images/newsletters/pod-017/dv071.jpg",
+      "alt": "Jamestown offers Alex flowers in Med Bay while Sam grins.",
+      "copy": [
+        "Somewhere on Shackleton Station, somebody in Hydroponics is missing a whole bouquet. The prime suspect is roughly the size of the Med Bay doorway and currently trying to disappear into it.",
+        "Alex gives Jamestown hell for bringing her flowers. Then she hugs the flowers. Then she wants a hug from Jamestown, at which point it becomes necessary to remind Wally that she’s still hooked up to an IV."
+      ]
+    },
+    {
+      "code": "DV-072",
+      "title": "Not Alone",
+      "image": "../../images/newsletters/pod-017/dv072.jpg",
+      "alt": "Alex stands under the shower with Sam in the next stall.",
+      "copy": [
+        "Alex knows Sam’s footsteps. She doesn’t have to turn around when he comes into the showers. He stays in the next stall, and eventually she tells him what scared her.",
+        "Sam came apart for her so fast he didn’t even have time to think. Now the people who did this to them know exactly how to do it again.",
+        "“I’m not leaving,” he tells her.",
+        "“That’s what scares me.”"
+      ]
+    },
+    {
+      "code": "DV-073",
+      "title": "Safe Here",
+      "image": "../../images/newsletters/pod-017/dv073.jpg",
+      "alt": "Alex curls up against Sam on the couch at Randolph House.",
+      "copy": [
+        "The front door sticks. The living room smells like coffee. Sam sits down on the couch and opens one arm. Alex crosses the room.",
+        "I named this card for what Sam says to her. Then Alex goes and tells him he can’t promise her that. And she’s right.",
+        "A little later he pulls the blanket down over her toes. Her feet are cold, so he rubs them, too."
+      ]
+    }
+  ],
+  "readerQuestion": "Which card would you send Kelli on Mars, and what would you write on the back?",
+  "interview": {
+    "title": "One sip. Then we begin.",
+    "image": "../../images/newsletters/pod-017/ld12-coffee.jpg",
+    "alt": "Tony drinks coffee at the workbench while LD-12 takes his through a bendy straw.",
+    "lines": [
+      {
+        "speaker": "LD-12",
+        "text": "Management, I have a question concerning the two men who passed the test."
+      },
+      {
+        "speaker": "TONY",
+        "text": "Can I have a sip of coffee first?"
+      },
+      {
+        "speaker": "LD-12",
+        "text": "You may."
+      },
+      {
+        "speaker": "TONY",
+        "text": "Why are you staring at me?"
+      },
+      {
+        "speaker": "LD-12",
+        "text": "I was instructed to wait one sip. You took three."
+      },
+      {
+        "speaker": "TONY",
+        "text": "Ask the question."
+      },
+      {
+        "speaker": "LD-12",
+        "text": "If both men passed, why is Randolph the one who gets to go home?"
+      },
+      {
+        "speaker": "TONY",
+        "text": "You’re assuming Kuranis wanted the same thing out of all three of them."
+      },
+      {
+        "speaker": "LD-12",
+        "text": "I see. I would like to discuss the flowers."
+      },
+      {
+        "speaker": "TONY",
+        "text": "That was a hell of a subject change."
+      },
+      {
+        "speaker": "LD-12",
+        "text": "I have decided I prefer Jamestown."
+      },
+      {
+        "speaker": "TONY",
+        "text": "Me too, buddy."
+      },
+      {
+        "speaker": "LD-12",
+        "text": "He walks into Med Bay, discovers he has embarrassed a woman he was trying to comfort, and immediately looks for a way to make himself smaller."
+      },
+      {
+        "speaker": "TONY",
+        "text": "Tough trick for Wally."
+      },
+      {
+        "speaker": "LD-12",
+        "text": "She makes room for him anyway."
+      },
+      {
+        "speaker": "TONY",
+        "text": "Yeah. She does."
+      },
+      {
+        "speaker": "LD-12",
+        "text": "Is that why you put him there?"
+      },
+      {
+        "speaker": "TONY",
+        "text": "I think by then we all needed somebody to walk through that door who was glad to see her."
+      },
+      {
+        "speaker": "LD-12",
+        "text": "Would you like another cup?"
+      },
+      {
+        "speaker": "TONY",
+        "text": "I thought you’d never ask."
+      },
+      {
+        "speaker": "LD-12",
+        "text": "I did. During sip two."
+      }
+    ]
+  },
+  "fieldReport": {
+    "code": "017-F",
+    "title": "The two-ply paper trail",
+    "image": "../../images/newsletters/pod-017/field-report-paper.jpg",
+    "alt": "Sam passes a roll of toilet paper under the divider between two bathroom stalls to Alex.",
+    "classification": "UNAUTHORIZED TRANSFER OF PAPER GOODS",
+    "copy": [
+      "At the time of the incident, Recruit Klein had exhausted her entire allocation of bathroom tissue. Recruit Randolph, operating out of the adjoining stall, had one full roll.",
+      "Klein requested assistance. Randolph passed the entire roll beneath the partition. At no point did he ask how much she needed, retain a reserve for himself, or consider how he was going to get out of there.",
+      "I asked Randolph what he would have done had Klein taken the roll and left.",
+      "“She wouldn’t.”",
+      "I put the same question to Klein.",
+      "“I didn’t.”",
+      "I have now spent forty minutes trying to explain to these two that the entire system depends on each of them trusting the other to pass the roll back.",
+      "Klein has asked me to read that last sentence out loud to myself.",
+      "I have read it three times. I would like a different case."
+    ]
+  },
+  "launchEyebrow": "POD TRANSMISSION // JANUARY 22, 2027",
+  "launchTitle": "A word to whoever runs Hydroponics",
+  "launchCopy": [
+    "If you’re looking for the guy who took your flowers, I didn’t see a damn thing.",
+    "You can catch up with Sam, Alex, and the rest of the Pod in The Dolphin — Vow and The Dolphin — Ember."
+  ],
+  "launchButton": "Begin The Dolphin",
+  "launchUrl": "https://lunadumupress.com/#books"
+}
