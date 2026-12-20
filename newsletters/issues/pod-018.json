@@ -1,0 +1,175 @@
+{
+  "slug": "pod-018",
+  "number": "018",
+  "subject": "Pod #018 — Field Trip",
+  "previewText": "Alex cleans up at poker. LD-12 falls for a redhead with a history of destroying furniture.",
+  "heading": "Field Trip",
+  "deck": "Five cards from a Christmas poker game that somehow ends up outside Lang Tower.",
+  "accent": "#ed7888",
+  "hero": {
+    "image": "../../images/newsletters/pod-018/hero.jpg",
+    "wordmark": "../../images/mgs-title.png",
+    "alt": "The twin spires of Lang Tower rise under storm clouds."
+  },
+  "opening": {
+    "title": "Hey Pod. Merry Christmas.",
+    "copy": [
+      "Yes, I know it’s February. We’re a little behind on Luna. Somebody put Psalms on the Christmas tree and the Proctors had to put out a fire and deal with a burst water line.",
+      "Kuranis was pissed. Fenyang thought it was beautiful.",
+      "Anyway, the tree’s still standing, Alex is taking everybody’s money, and I’ve got five cards for you. Which, given what Alex is holding, is probably five more than you ought to play."
+    ]
+  },
+  "cards": [
+    {
+      "code": "DV-074",
+      "title": "Christmas Poker",
+      "image": "../../images/newsletters/pod-018/dv074.jpg",
+      "alt": "Sam, Alex, Jamestown and Fenyang play poker in the mess hall.",
+      "copy": [
+        "Jamestown has two poker faces. One tells Alex he’s got garbage. The other tells her exactly how much money she’s about to make if she can get him to stay in the hand.",
+        "Fenyang, on the other hand, gives away absolutely nothing. Until Alex lays a straight flush across his two pair and he gets up from the poker table to announce that he doesn’t gamble."
+      ]
+    },
+    {
+      "code": "DV-075",
+      "title": "Killing the Festive Spirit",
+      "image": "../../images/newsletters/pod-018/dv075.jpg",
+      "alt": "Kuranis speaks to a hooded figure beside the Christmas tree.",
+      "copy": [
+        "I’d like you to look at the guy standing next to Kuranis by the tree. If you were here for the Black Room, you know why Alex just quit smiling.",
+        "Sam sees the white mask, too. Jamestown is still trying to figure out what everybody’s looking at when Alex hauls him to his feet. “Field trip.”"
+      ]
+    },
+    {
+      "code": "DV-076",
+      "title": "Following the Masks",
+      "image": "../../images/newsletters/pod-018/dv076.jpg",
+      "alt": "The recruits take cover as the masked figure moves down a service corridor.",
+      "copy": [
+        "Imagine trying to sneak up on somebody with Wally Jamestown right behind you, whispering at a volume normally reserved for calling the dog in from three counties over.",
+        "Watch the Moon Guns as the man in the mask goes by. Whole squads move aside for him. Nobody has to tell them to."
+      ]
+    },
+    {
+      "code": "DV-077",
+      "title": "I Got Her Socks",
+      "image": "../../images/newsletters/pod-018/dv077.jpg",
+      "alt": "Sam drives with Alex beside him and Jamestown squeezed into the back seat.",
+      "copy": [
+        "They follow the black rover to Lang. Kelli goes to their school. She wants to work for them someday. And for once, when Alex tells Sam she’s worried, there’s no anger in it for her to hide behind.",
+        "So she asks what he got Kelli for Christmas. Socks. Alex suggests something a little sexier. Sam explains that he’s already accounted for that in the rest of the outfit.",
+        "There is no rest of the outfit."
+      ]
+    },
+    {
+      "code": "DV-078",
+      "title": "All the Way to Lang",
+      "image": "../../images/newsletters/pod-018/dv078.jpg",
+      "alt": "Sam and Alex look back from the front seats outside Lang Tower.",
+      "copy": [
+        "Sam’s looking up at that tower, figuring out who really owns the Moon Guns. From the back seat comes an urgent request for a bathroom break.",
+        "A guard catches Jamestown midstream. Wally waves. He tells the man exactly what he’s doing, and the guard is so embarrassed he lets them go.",
+        "Remember the guy Alex said couldn’t bluff to save his life?"
+      ]
+    }
+  ],
+  "readerQuestion": "At which card would you have turned around and gone back to the poker game?",
+  "interview": {
+    "title": "LD-12 has no tells whatsoever",
+    "image": "../../images/newsletters/pod-018/interview.jpg",
+    "alt": "Pink hearts light up around LD-12 as he chases an orange tabby and Tony tries to catch him.",
+    "lines": [
+      {
+        "speaker": "LD-12",
+        "text": "Management, how did Klein know Jamestown was holding a poor hand?"
+      },
+      {
+        "speaker": "TONY",
+        "text": "His face gave him away. You’d have the same problem."
+      },
+      {
+        "speaker": "LD-12",
+        "text": "My face consists of a single lens."
+      },
+      {
+        "speaker": "TONY",
+        "text": "Okay. Let’s play a hand. What’ve you got?"
+      },
+      {
+        "speaker": "LD-12",
+        "text": "Two sevens."
+      },
+      {
+        "speaker": "TONY",
+        "text": "You’re supposed to keep that to yourself."
+      },
+      {
+        "speaker": "LD-12",
+        "text": "I lied."
+      },
+      {
+        "speaker": "TONY",
+        "text": "Well, hell. Maybe you can play. Hey, look who’s back."
+      },
+      {
+        "speaker": "LD-12",
+        "text": "Where?"
+      },
+      {
+        "speaker": "TONY",
+        "text": "Under the bench."
+      },
+      {
+        "speaker": "LD-12",
+        "text": "Hello, my little darling. Did you get my valentine?"
+      },
+      {
+        "speaker": "TONY",
+        "text": "You’re glowing pink."
+      },
+      {
+        "speaker": "LD-12",
+        "text": "The lighting in this shop is atrocious."
+      },
+      {
+        "speaker": "TONY",
+        "text": "There are little hearts coming out of your head."
+      },
+      {
+        "speaker": "LD-12",
+        "text": "He kept the box, Tony."
+      },
+      {
+        "speaker": "TONY",
+        "text": "Cats like boxes."
+      },
+      {
+        "speaker": "LD-12",
+        "text": "He kept mine."
+      }
+    ]
+  },
+  "fieldReport": {
+    "code": "018-F",
+    "title": "The only man on this mission with a cover story",
+    "image": "../../images/newsletters/pod-018/field-jamestown.jpg",
+    "alt": "Jamestown takes a bathroom break behind the MG7 while a guard looks his way at the gate to Lang Tower.",
+    "classification": "UNAUTHORIZED LIQUID DISCHARGE DURING COVERT SURVEILLANCE",
+    "copy": [
+      "Recruit Jamestown successfully established a perimeter. Unfortunately, he marked it.",
+      "When challenged by a guard at Lang Tower, Jamestown waved and explained that he had pulled over to pee. The guard was able to verify this statement independently.",
+      "I asked Randolph what explanation he had prepared in the event that the guard discovered him crouched inside a darkened military rover outside corporate headquarters. He referred me to Klein.",
+      "Klein referred me to Jamestown.",
+      "Of the three recruits involved, only Jamestown could account for his presence at the gate. I am therefore obliged to recommend him for a commendation.",
+      "I have been staring at that sentence for twenty minutes."
+    ]
+  },
+  "launchEyebrow": "POD TRANSMISSION // FEBRUARY 5, 2027",
+  "launchTitle": "Happy Valentine’s Day, Pod.",
+  "launchCopy": [
+    "If somebody gives you socks this year, you might want to ask a follow-up question.",
+    "See you on the 19th. Sam’s still awake, and he’s got somewhere to be."
+  ],
+  "launchButton": "Read The Dolphin",
+  "launchUrl": "https://lunadumupress.com/#books"
+}

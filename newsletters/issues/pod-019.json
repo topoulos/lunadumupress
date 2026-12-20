@@ -1,0 +1,181 @@
+{
+  "slug": "pod-019",
+  "number": "019",
+  "subject": "Pod #019 — Whole People",
+  "previewText": "Sam gets a portrait of his family. I let LD-12 do mine. Apparently I should have been more specific.",
+  "heading": "Whole People",
+  "deck": "Three cards. One photograph. Christmas night at Thin Line Ink.",
+  "accent": "#59c6bc",
+  "hero": {
+    "image": "../../images/newsletters/pod-019/hero.jpg",
+    "wordmark": "../../images/mgs-title.png",
+    "alt": "Neon lights spill onto the wet street outside Thin Line Ink in Luna City."
+  },
+  "opening": {
+    "title": "Hey Pod. Remember the picture of the girls?",
+    "copy": [
+      "Christmas Day, I sent you a card called Sisters Marked. Alex and Kelli at Thin Line Ink, both of them grinning, showing off their matching dolphins.",
+      "There was a third person there that day. Somebody had to take the picture.",
+      "A few hours after that little adventure at Lang Tower, Sam takes it back to the shop."
+    ]
+  },
+  "cards": [
+    {
+      "code": "DV-079",
+      "title": "Return to Thin Line Ink",
+      "image": "../../images/newsletters/pod-019/dv079.jpg",
+      "alt": "Sam shows the artist a photograph at the counter of Thin Line Ink.",
+      "copy": [
+        "Back in the barracks, Sam catches a glimpse of the dolphin just under Alex’s collarbone. He’s got his thumb on the one around his neck. Kelli’s wearing hers on Mars.",
+        "He gets dressed and slips out. One shop in that stretch of Nobile is still open, and the woman behind the counter remembers him."
+      ]
+    },
+    {
+      "code": "DV-080",
+      "title": "The Tattooed Vow",
+      "image": "../../images/newsletters/pod-019/dv080.jpg",
+      "alt": "The artist works on Sam’s chest under a lamp.",
+      "copy": [
+        "I keep thinking about the little bandages. The artist gets Alex’s crooked grin right. She gets Kelli’s eyes right. And she takes the time to put in those little bandages under the girls’ fresh tattoos.",
+        "Partway through, she asks who they are.",
+        "“My family.”"
+      ]
+    },
+    {
+      "code": "DV-081",
+      "title": "Something to Lose",
+      "image": "../../images/newsletters/pod-019/dv081.jpg",
+      "alt": "Sam stands alone on the perimeter walkway beneath a red Earth.",
+      "copy": [
+        "It’s past midnight when Sam walks the perimeter of Shackleton Station. From here he can still see Lang Tower across the crater. He lays a hand over the fresh ink.",
+        "Kuranis called them levers. God, I hate giving that man the last word.",
+        "So I’m giving it to Sam. Go back one card. Read his answer again."
+      ]
+    }
+  ],
+  "readerQuestion": "Which of these three cards would you send Kelli if you had to tell her what Sam did that night?",
+  "interview": {
+    "title": "I said “something that reminds you of me.”",
+    "image": "../../images/newsletters/pod-019/interview-tattoo.jpg",
+    "alt": "LD-12 gives a thumbs-up while tattooing DORK on Tony’s forearm in the workshop.",
+    "lines": [
+      {
+        "speaker": "LD-12",
+        "text": "Management, please stop moving. I’m trying to finish the K."
+      },
+      {
+        "speaker": "TONY",
+        "text": "I asked for something that reminds you of me."
+      },
+      {
+        "speaker": "LD-12",
+        "text": "You did. I knew immediately."
+      },
+      {
+        "speaker": "TONY",
+        "text": "You didn’t even have to think about it?"
+      },
+      {
+        "speaker": "LD-12",
+        "text": "I spent considerable time choosing the font."
+      },
+      {
+        "speaker": "TONY",
+        "text": "Sam walks into Thin Line Ink and gets a beautiful portrait of the two people he loves most in the world. I get DORK."
+      },
+      {
+        "speaker": "LD-12",
+        "text": "That brings me to my question. Why didn’t Randolph get a dolphin?"
+      },
+      {
+        "speaker": "TONY",
+        "text": "He’s already got one."
+      },
+      {
+        "speaker": "LD-12",
+        "text": "The girls have two between them. A third would complete the set."
+      },
+      {
+        "speaker": "TONY",
+        "text": "What do you remember about the day they got those tattoos?"
+      },
+      {
+        "speaker": "LD-12",
+        "text": "Klein was laughing."
+      },
+      {
+        "speaker": "TONY",
+        "text": "What else?"
+      },
+      {
+        "speaker": "LD-12",
+        "text": "So was Kelli."
+      },
+      {
+        "speaker": "TONY",
+        "text": "There you go."
+      },
+      {
+        "speaker": "LD-12",
+        "text": "I would like a copy of the photograph."
+      },
+      {
+        "speaker": "TONY",
+        "text": "Sure. What for?"
+      },
+      {
+        "speaker": "LD-12",
+        "text": "I remember what Klein looked like in Med Bay. I’d like to be able to see her laughing whenever I want."
+      },
+      {
+        "speaker": "TONY",
+        "text": "Yeah. Me too."
+      },
+      {
+        "speaker": "LD-12",
+        "text": "May I have your other arm?"
+      },
+      {
+        "speaker": "TONY",
+        "text": "What are you putting on that one?"
+      },
+      {
+        "speaker": "LD-12",
+        "text": "My signature."
+      },
+      {
+        "speaker": "TONY",
+        "text": "You’re signing your work?"
+      },
+      {
+        "speaker": "LD-12",
+        "text": "Well, ten years from now you’ll still know you’re a dork. I’d like you to remember who loved you enough to tell you."
+      }
+    ]
+  },
+  "fieldReport": {
+    "code": "019-F",
+    "title": "The least convincing man in the room",
+    "image": "../../images/newsletters/pod-019/field-bandage.jpg",
+    "alt": "In the barracks showers, Sam looks away while Alex smirks at the conspicuous white bandage over his heart.",
+    "classification": "CONCEALMENT OF EVIDENCE IN PLAIN SIGHT",
+    "copy": [
+      "Recruit Randolph has attempted to conceal a tattoo from Recruit Klein by placing a large white square over it. This would have been sufficient had he stopped there.",
+      "Unfortunately, he then began checking to see if she was looking.",
+      "I asked Klein how long it took her to notice the bandage.",
+      "“What bandage?”",
+      "For the record, she maintained the expression pictured above throughout the interview.",
+      "Randolph has since approached me in confidence to ask whether Klein knows what’s under the dressing. I advised him that she had given no indication she was even aware of its existence.",
+      "He thanked me and left.",
+      "I owe that woman forty credits. I was certain he’d come back."
+    ]
+  },
+  "launchEyebrow": "POD TRANSMISSION // FEBRUARY 19, 2027",
+  "launchTitle": "One for the fridge.",
+  "launchCopy": [
+    "If you’ve got a photo like that buried somewhere in your phone, go find it. Send it to the other people in it. Tell them you were thinking about them.",
+    "And if you were the one behind the camera, get in the next one."
+  ],
+  "launchButton": "Read The Dolphin",
+  "launchUrl": "https://lunadumupress.com/#books"
+}
