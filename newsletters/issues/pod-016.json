@@ -1,0 +1,111 @@
+{
+  "slug": "pod-016",
+  "number": "016",
+  "subject": "Pod #016 — The part she loves",
+  "previewText": "Alex asks Sam for one promise. Meanwhile, LD-12 has packed snow around me and is taking questions.",
+  "heading": "The Part She Loves",
+  "deck": "A promise made in the dark. Four cards from The Dolphin — Vow.",
+  "accent": "#eb6849",
+  "hero": {
+    "image": "../../images/newsletters/pod-016/courtyard.jpg",
+    "wordmark": "../../images/mgs-title.png",
+    "alt": "An empty training courtyard under a red moon"
+  },
+  "opening": {
+    "title": "Happy New Year, Pod.",
+    "copy": [
+      "I hope you had a good Christmas. I left you at a shuttle terminal on Christmas Day, which, in hindsight, was kind of a rotten thing to do.",
+      "I’d love to tell you I’m going to make it up to you today.",
+      "Remember that last card? Sam had one arm around Alex while he kissed Kelli goodbye. Take a look at what he’s doing with that hand a few weeks later."
+    ]
+  },
+  "cards": [
+    {
+      "code": "DV-066",
+      "title": "The Part She Loves",
+      "image": "../../images/newsletters/pod-016/dv066.jpg",
+      "alt": "Sam and Alex hold hands across the gap between their bunks",
+      "copy": [
+        "Kelli’s been gone for weeks. In the dark, a bunk apart, Alex asks Sam for a promise. Whatever happens to them here, he can’t let it make him mean.",
+        "Sam gives her his word. He figures Kelli wouldn’t have fallen in love with a mean man. Alex reaches across the gap and takes his hand."
+      ]
+    },
+    {
+      "code": "DV-067",
+      "title": "Balance",
+      "image": "../../images/newsletters/pod-016/dv067.jpg",
+      "alt": "Fenyang guides Alex’s stance while Sam watches from a bench",
+      "copy": [
+        "Sam and Alex head out to the yard to blow off steam. Somewhere along the way, Alex picks up an audience.",
+        "Fenyang sees enough in her to offer to train her in Psalm warfare. I love where Sam is on this card. Way back there on the bench, watching the man who’s watching Alex. Something about Fenyang bothers him."
+      ]
+    },
+    {
+      "code": "DV-068",
+      "title": "Levers",
+      "image": "../../images/newsletters/pod-016/dv068.jpg",
+      "alt": "Two hooded figures restrain Alex in the test chamber",
+      "copy": [
+        "How much pain can Sam Randolph take? Kuranis could spend all day getting an answer to that one.",
+        "There’s a much quicker way to find out what’ll break him. They break Alex’s arm."
+      ]
+    },
+    {
+      "code": "DV-069",
+      "title": "Test Over",
+      "image": "../../images/newsletters/pod-016/dv069.jpg",
+      "alt": "Sam stands between two fallen figures with Alex still in the chair",
+      "copy": [
+        "Two people are dead. Alex is still in the chair. Then everything goes dark for Sam.",
+        "Go back three cards. Look at those two hands between the bunks. I keep coming back to what Alex asked him to promise, and wondering what she’d say if he asked her now whether he kept it."
+      ]
+    }
+  ],
+  "readerQuestion": "Did Sam keep his promise to Alex? Which card made up your mind?",
+  "interview": {
+    "title": "The interview will conclude at the first sign of a thaw",
+    "image": "../../images/newsletters/pod-016/snowman-tony.jpg",
+    "alt": "LD-12 packs snow around Tony, leaving his face sticking out of a three-button snowman.",
+    "lines": [
+      { "speaker": "LD-12", "text": "Management, on card sixty-six, why does Alex take Sam’s hand?" },
+      { "speaker": "TONY", "text": "Can you get my right arm out?" },
+      { "speaker": "LD-12", "text": "Certainly." },
+      { "speaker": "TONY", "text": "That’s a stick." },
+      { "speaker": "LD-12", "text": "Point to the card with it." },
+      { "speaker": "TONY", "text": "She’s just asked a guy who’s been good to her to promise he won’t turn mean. Imagine how that lands with Sam." },
+      { "speaker": "LD-12", "text": "He thinks she believes he’s capable of it." },
+      { "speaker": "TONY", "text": "Yeah. That stings. But then she reaches over for him." },
+      { "speaker": "LD-12", "text": "I have reviewed the remaining three cards. I would like to withdraw a question." },
+      { "speaker": "TONY", "text": "Which one?" },
+      { "speaker": "LD-12", "text": "I was going to ask why Randolph failed to remain seated." },
+      { "speaker": "TONY", "text": "What changed your mind?" },
+      { "speaker": "LD-12", "text": "I looked at sixty-six again." },
+      { "speaker": "TONY", "text": "Hey, buddy? Is that your hand?" },
+      { "speaker": "LD-12", "text": "I am checking your circulation." },
+      { "speaker": "TONY", "text": "You’ve been checking it for a while." },
+      { "speaker": "LD-12", "text": "Would you prefer the stick?" }
+    ]
+  },
+  "fieldReport": {
+    "code": "016-F",
+    "title": "The gentleman in black",
+    "image": "../../images/newsletters/pod-016/field-report-kuranis.jpg",
+    "alt": "Victor Kuranis sits at a black table with three hooded Ellipse worshippers in identical silver masks.",
+    "classification": "FAILURE TO IDENTIFY THE CHAIR",
+    "copy": [
+      "At the request of Management, I have reviewed the attached surveillance photograph to determine who chaired the meeting. Mr. Kuranis was kind enough to identify the individual in question as “the gentleman in black.”",
+      "I asked Mr. Kuranis to be more specific. He said, “To my right.” There are two gentlemen to his right. When I asked which one, he said, “My immediate right.”",
+      "Excellent. We were getting somewhere.",
+      "I then circulated the photograph among the three Ellipse worshippers and asked each to mark himself with an X. All three selected the same gentleman.",
+      "As an ordained minister, I respect the right of the faithful to gather in fellowship. As a private investigator, I would like the other two to explain where they were.",
+      "Correction from Management: I have been asked to identify who ordered the chairs. Apparently we were billed for six."
+    ]
+  },
+  "launchEyebrow": "POD TRANSMISSION // JANUARY 8, 2027",
+  "launchTitle": "Back to the bunks.",
+  "launchCopy": [
+    "You can read Sam and Alex’s story in The Dolphin — Vow. The Dolphin — Ember picks up where Vow leaves off."
+  ],
+  "launchButton": "Begin The Dolphin",
+  "launchUrl": "https://lunadumupress.com/#books"
+}

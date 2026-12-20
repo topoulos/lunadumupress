@@ -133,6 +133,7 @@ export function renderNewsletter(issue) {
   <table role="presentation" class="shell" width="100%" bgcolor="#050608" style="width:100%;background:#050608;border-collapse:collapse;"><tr><td align="center" bgcolor="#050608" style="background:#050608;">
     <table role="presentation" class="frame" width="680" bgcolor="#0a0c0f" style="width:100%;max-width:680px;background:#0a0c0f;border-collapse:collapse;">
       <tr><td class="hero" bgcolor="#07090d" style="padding:0;background:#07090d;">
+        ${issue.hero.wordmark ? `<img src="${esc(issue.hero.wordmark)}" alt="Moon Gun Sam" width="540" style="display:block;width:80%;max-width:540px;height:auto;margin:0 auto;padding:24px 0;">` : ""}
         <img class="hero-image" src="${esc(issue.hero.image)}" alt="${esc(issue.hero.alt || "Moon Gun Sam")}" width="680" style="display:block;width:100%;max-width:680px;height:auto;border:0;">
         <div class="hero-copy" style="${font}padding:36px 44px 42px;text-align:center;background:#090b0e;">
           <h1 class="issue" style="${font}margin:0 0 12px;color:#ffffff;font-size:32px;line-height:1.15;">${esc(issue.heading)}</h1>
