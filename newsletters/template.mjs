@@ -197,7 +197,7 @@ export function renderNewsletter(issue) {
         <strong style="color:#d7dce2">Luna Dumu Press</strong><br>
         Mythic sci-fi about love, power, and survival.<br><br>
         <a href="https://lunadumupress.com" style="color:#9db9d6;">Website</a> &nbsp;·&nbsp;
-        <a href="https://shop.lunadumupress.com" style="color:#9db9d6;">Store</a> &nbsp;·&nbsp;
+        <a href="https://moongunsam.printful.me" style="color:#9db9d6;">Store</a> &nbsp;·&nbsp;
         <a href="https://moon-gun-sam.subscribepage.io" style="color:#9db9d6;">Pod Archive</a><br><br>
         You received this transmission because you joined the Pod.<br>
         <a href="{$unsubscribe}" style="color:#9db9d6;">Unsubscribe</a><br><br>
