@@ -1,6 +1,33 @@
 {
   "items": [
     {
+      "id": "elijah-siegler-short-2026-12-28",
+      "type": "news",
+      "date": "2026-12-28",
+      "title": "Music by Elijah Siegler",
+      "summary": "Our Dec 22 short, “Music by Elijah Siegler,” is a thank-you to the composer behind the Moon Gun Sam music. Anthony calls Elijah a composer, singer, violinist, and pianist whose music fits this universe, and says we're honored to work with him.",
+      "link": "https://youtube.com/shorts/GTl3dV09O10",
+      "joinLink": "https://lunadumupress.com/join"
+    },
+    {
+      "id": "christmas-pod-015-2026-12-28",
+      "type": "news",
+      "date": "2026-12-28",
+      "title": "The Christmas Pod: Already a Family",
+      "summary": "Pod #015, “Already a Family,” went out on Christmas Day, Dec 25, with a Christmas note from Anthony and the news that Psalms of Chaos is available for preorder ahead of its April 3, 2027 release. If you aren't in the Pod yet, join and the next issue can land in your inbox.",
+      "link": "https://lunadumupress.com/buy-psalms.html",
+      "joinLink": "https://lunadumupress.com/join"
+    },
+    {
+      "id": "holiday-ebook-sale-curios-2026-12-28",
+      "type": "news",
+      "date": "2026-12-28",
+      "title": "Holiday ebook sale: Vow $0.99, Ember $4.99",
+      "summary": "Through Dec 31, the Vow ebook is $0.99 and the Ember ebook is $4.99 on Curios. It's a good time to start Moon Gun Sam, or catch up on Vow and Ember, before Psalms of Chaos.",
+      "link": "https://lunadumupress.com/buy-vow.html",
+      "joinLink": "https://lunadumupress.com/join"
+    },
+    {
       "id": "vow-audiobook-in-production-2026-12-09",
       "type": "news",
       "date": "2026-12-09",
