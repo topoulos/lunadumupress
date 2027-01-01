@@ -29,6 +29,20 @@
       .start-links { justify-content: center; }
     }
   </style>
+  <!-- Google tag (gtag.js) -->
+  <script>
+    (function () {
+      var googleTag = document.createElement('script');
+      googleTag.async = true;
+      googleTag.src = 'https://www.googletagmanager.com/gtag/js?id=AW-18230546993';
+      document.head.appendChild(googleTag);
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function(){dataLayer.push(arguments);};
+      gtag('js', new Date());
+      gtag('config', 'AW-18230546993');
+      gtag('config', 'G-9HLFJCJ650');
+    }());
+  </script>
 </head>
 <body>
   <header class="buy-nav">
@@ -132,5 +146,67 @@
   <footer class="buy-footer">
     © 2026 Luna Dumu Press · <a href="/privacy.html">Privacy Policy</a> · <a href="/revisions">Revisions</a> · <a href="https://moongunsam.printful.me" target="_blank" rel="noopener noreferrer">Visit the Store</a>
   </footer>
+  <!-- Google Ads click ID + signup email stash for vow-thanks conversion -->
+  <script src="mgs-signup-attribution.js"></script>
+
+  <script>
+    (function () {
+      var buyLinks = [
+        ['https://curios.com/buy/1475984', 'ebook'],
+        ['https://curios.com/buy/1475988', 'paperback'],
+        ['https://curios.com/buy/1475989', 'hardcover'],
+        ['https://mybook.to/psalms-of-chaos', 'booklinker']
+      ];
+
+      function trackBuyClick(event) {
+        if (event.type === 'auxclick' && event.button !== 1) return;
+        var target = event.target;
+        if (target && target.nodeType !== 1) target = target.parentElement;
+        var link = target && target.closest ? target.closest('a[href]') : null;
+        if (!link) return;
+        buyLinks.forEach(function (entry) {
+          if (link.href === entry[0] && typeof window.gtag === 'function') {
+            window.gtag('event', 'outbound_click', {
+              button: entry[1],
+              link_url: link.href,
+              book: 'psalms',
+              transport_type: 'beacon'
+            });
+          }
+        });
+      }
+
+      document.addEventListener('click', trackBuyClick);
+      document.addEventListener('auxclick', trackBuyClick);
+
+      var current = new URLSearchParams(window.location.search);
+      if (!current.toString()) return;
+
+      Array.prototype.forEach.call(document.querySelectorAll('a[href]'), function (link) {
+        try {
+          var href = link.getAttribute('href');
+          var url = new URL(href, window.location.href);
+          if (url.origin !== window.location.origin && url.origin !== 'https://lunadumupress.com') return;
+          if (url.pathname !== '/join' && url.pathname !== '/join.html') return;
+
+          var hashIndex = href.indexOf('#');
+          var beforeHash = hashIndex === -1 ? href : href.slice(0, hashIndex);
+          var hash = hashIndex === -1 ? '' : href.slice(hashIndex);
+          var queryIndex = beforeHash.indexOf('?');
+          var base = queryIndex === -1 ? beforeHash : beforeHash.slice(0, queryIndex);
+          var merged = new URLSearchParams(queryIndex === -1 ? '' : beforeHash.slice(queryIndex + 1));
+          var replaced = [];
+          current.forEach(function (value, key) {
+            if (replaced.indexOf(key) === -1) {
+              merged.delete(key);
+              replaced.push(key);
+            }
+            merged.append(key, value);
+          });
+          link.setAttribute('href', base + '?' + merged.toString() + hash);
+        } catch (error) {}
+      });
+    }());
+  </script>
 </body>
 </html>
